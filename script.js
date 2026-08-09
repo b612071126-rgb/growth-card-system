@@ -31,13 +31,13 @@ const box=document.getElementById("categories");
 
 
 
-categories.forEach(item=>{
+categories.forEach((item,index)=>{
 
 
 const div=document.createElement("div");
 
 
-div.className="category";
+div.className="category card"+index;
 
 
 div.innerHTML=`

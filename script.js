@@ -1,35 +1,60 @@
-const app=document.getElementById("app");
+const categories=[
+
+{
+icon:"🧠",
+title:"情绪管理"
+},
 
 
-cards.forEach(card=>{
+{
+icon:"⚡",
+title:"行动力"
+},
 
 
-let div=document.createElement("div");
+{
+icon:"📚",
+title:"学习成长"
+},
 
 
-div.className="card";
+{
+icon:"🌱",
+title:"人生方向"
+}
+
+];
+
+
+
+const box=document.getElementById("categories");
+
+
+
+categories.forEach(item=>{
+
+
+const div=document.createElement("div");
+
+
+div.className="category";
 
 
 div.innerHTML=`
 
 <div class="icon">
-${card.icon}
+${item.icon}
 </div>
 
 
-<h3>
-${card.title}
-</h3>
-
-
-<p>
-${card.front}
-</p>
+<div class="title">
+${item.title}
+</div>
 
 `;
 
 
-app.appendChild(div);
+box.appendChild(div);
 
 
 });
